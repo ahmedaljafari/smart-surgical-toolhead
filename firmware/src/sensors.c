@@ -93,6 +93,7 @@ void sensors_init(sensors_t *s) {
     s->temp_ok = i2c_read(TMP, 0x0F, b, 2) && (b[0] & 0x0F) == 0x01 && b[1] == 0x17;
     s->force_ok = force_init(); s->range_ok = tof_init(); s->imu_ok = imu_init(s);
     t_force = t_range = t_retry = t_slow = t_imu = now_ms();
+    t_slow -= 200;                               /* read the temperature on the first poll: until then temp_cc is 0, not a measurement */
 }
 void sensors_poll(sensors_t *s) {
     uint32_t n = now_ms(); uint8_t b[12];
