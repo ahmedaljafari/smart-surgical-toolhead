@@ -1,0 +1,9 @@
+/build/
+firmware/build/*
+!firmware/build/toolhead.hex
+!firmware/build/toolhead.bin
+*.lck
+*.kicad_prl
+*-backups/
+fp-info-cache
+__pycache__/

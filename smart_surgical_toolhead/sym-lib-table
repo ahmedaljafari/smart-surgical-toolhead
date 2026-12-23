@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "SST")(type "KiCad")(uri "${KIPRJMOD}/SST.kicad_sym")(options "")(descr "Smart Surgical Toolhead"))
+)

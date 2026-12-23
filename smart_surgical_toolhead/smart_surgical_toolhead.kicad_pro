@@ -1,0 +1,388 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {},
+      "rules": {
+        "min_clearance": 0.127,
+        "min_connection": 0.1,
+        "min_copper_edge_clearance": 0.3,
+        "min_hole_clearance": 0.2,
+        "min_hole_to_hole": 0.25,
+        "min_silk_clearance": 0.0,
+        "min_text_height": 0.6,
+        "min_text_thickness": 0.08,
+        "min_through_hole_diameter": 0.2,
+        "min_track_width": 0.127,
+        "min_via_annular_width": 0.1,
+        "min_via_diameter": 0.45,
+        "min_resolved_spokes": 1,
+        "solder_mask_to_copper_clearance": 0.0
+      }
+    }
+  },
+  "meta": {
+    "filename": "smart_surgical_toolhead.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.2,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "via_diameter": 0.5,
+        "via_drill": 0.25,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.2,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "ROBOT",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "via_diameter": 0.5,
+        "via_drill": 0.25,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.2,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "ROBOT_PWR",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.4,
+        "via_diameter": 0.5,
+        "via_drill": 0.25,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.2,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "PATIENT",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "via_diameter": 0.5,
+        "via_drill": 0.25,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.2,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "PATIENT_PWR",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.5,
+        "via_drill": 0.25,
+        "wire_width": 6
+      }
+    ],
+    "meta": {
+      "version": 4
+    },
+    "netclass_patterns": [
+      {
+        "netclass": "ROBOT_PWR",
+        "pattern": "/+24V"
+      },
+      {
+        "netclass": "PATIENT_PWR",
+        "pattern": "/+3V3"
+      },
+      {
+        "netclass": "PATIENT_PWR",
+        "pattern": "/+3V7_ISO"
+      },
+      {
+        "netclass": "ROBOT_PWR",
+        "pattern": "/+5V"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/AVDD"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/BOOT0"
+      },
+      {
+        "netclass": "ROBOT",
+        "pattern": "/BUCK_CB"
+      },
+      {
+        "netclass": "ROBOT",
+        "pattern": "/BUCK_FB"
+      },
+      {
+        "netclass": "ROBOT_PWR",
+        "pattern": "/BUCK_SW"
+      },
+      {
+        "netclass": "ROBOT",
+        "pattern": "/CAN_H"
+      },
+      {
+        "netclass": "ROBOT",
+        "pattern": "/CAN_L"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/CAN_RX"
+      },
+      {
+        "netclass": "ROBOT",
+        "pattern": "/CAN_TERM"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/CAN_TX"
+      },
+      {
+        "netclass": "ROBOT_PWR",
+        "pattern": "GNDP"
+      },
+      {
+        "netclass": "PATIENT_PWR",
+        "pattern": "GNDS"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/I2C_SCL"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/I2C_SDA"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/IMU_INT1"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/LC_SN"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/LC_SN_F"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/LC_SP"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/LC_SP_F"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/LED1_A"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/LED2_A"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/LED_FLT"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/LED_STAT"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/LIM1"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/LIM1_IN"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/LIM2"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/LIM2_IN"
+      },
+      {
+        "netclass": "ROBOT_PWR",
+        "pattern": "/MOT_A"
+      },
+      {
+        "netclass": "ROBOT_PWR",
+        "pattern": "/MOT_B"
+      },
+      {
+        "netclass": "ROBOT",
+        "pattern": "/MOT_ILIM"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/MOT_IN1"
+      },
+      {
+        "netclass": "ROBOT",
+        "pattern": "/MOT_IN1_R"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/MOT_IN2"
+      },
+      {
+        "netclass": "ROBOT",
+        "pattern": "/MOT_IN2_R"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/NAU_CFN"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/NAU_CFP"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/NAU_DRDY"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/NAU_VBG"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/NRST"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/OSC_IN"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/OSC_OUT"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/SWCLK"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/SWDIO"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/TOF_INT"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/TOF_XSHUT"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/VCAP1"
+      },
+      {
+        "netclass": "ROBOT_PWR",
+        "pattern": "/VIN_F"
+      },
+      {
+        "netclass": "ROBOT_PWR",
+        "pattern": "/VIN_RAW"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "/VISO_SEL"
+      },
+      {
+        "netclass": "ROBOT",
+        "pattern": "unconnected-(J1-*"
+      },
+      {
+        "netclass": "ROBOT",
+        "pattern": "unconnected-(U1-*"
+      },
+      {
+        "netclass": "ROBOT",
+        "pattern": "unconnected-(U2-*"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "unconnected-(U4-*"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "unconnected-(U5-*"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "unconnected-(U6-*"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "unconnected-(U7-*"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "unconnected-(U8-*"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "unconnected-(U10-*"
+      },
+      {
+        "netclass": "PATIENT",
+        "pattern": "unconnected-(U13-*"
+      }
+    ]
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "sheets": [
+    [
+      "8808b224-0bc2-5e08-b5d5-8e21669638a9",
+      "Root"
+    ]
+  ]
+}

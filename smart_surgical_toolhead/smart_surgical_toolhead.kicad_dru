@@ -1,0 +1,6 @@
+(version 1)
+# 2 MOPP at 250 VRMS working voltage: 8 mm creepage. The barrier has no slots, so surface creepage
+# is never shorter than this same-layer clearance. verify_barrier.py measures it independently.
+(rule "Isolation_clearance_8mm"
+  (constraint clearance (min 8mm))
+  (condition "(A.NetClass == 'ROBOT' || A.NetClass == 'ROBOT_PWR') && (B.NetClass == 'PATIENT' || B.NetClass == 'PATIENT_PWR')"))
